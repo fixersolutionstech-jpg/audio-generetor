@@ -1,0 +1,6 @@
+{
+  "name": "Conversor de Texto em Áudio",
+  "description": "Converta textos em áudio MP3 com diferentes vozes, estilos narrativos e sotaques em português.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
